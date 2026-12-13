@@ -53,7 +53,7 @@ My projects are pinned above and listed here as I complete them:
 
 ## 📫 Let's Connect
 
-- 💼 LinkedIn: *add your profile link here*
+- 💼 LinkedIn: *www.linkedin.com/in/sara-panditharatna-991906326*
 
 ---
 
