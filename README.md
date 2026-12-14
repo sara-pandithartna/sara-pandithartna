@@ -32,7 +32,7 @@ I hold a Higher Diploma in Computing and Software Engineering and am now complet
 
 My projects are pinned above and listed here as I complete them:
 
-- 🚧 **Expense Tracker (Python)** – command-line app to record and summarize spending *(in progress)*
+- **Expense Tracker (Python)** – command-line app to record and summarize spending
 - 🔜 Data analysis projects using Python, SQL and Excel *(coming soon)*
 
 ---
